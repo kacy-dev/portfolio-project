@@ -260,11 +260,11 @@ body {
     line-height: 1.6;
 }
 
-.about-wrapper .about-left-wrapper h2 span, .resume-right h2 span{
+.about-wrapper .about-left-wrapper h2 span, .resume-right h2 span, .service-content h2 span{
     color: var(--btnColor);
 }
 
-.about-wrapper .about-left-wrapper h2 {
+.about-wrapper .about-left-wrapper h2,  .service-content h2{
     color: var(--textColor);
     font-size: 30px;
     margin: 10px 0 20px 0;
@@ -445,7 +445,7 @@ body {
 }
 
 
-.resume-content .rs-content-wrapper .rs-content .rs-icon {
+.resume-content .rs-content-wrapper .rs-content .rs-icon, .service-item .service-item-content .s-icon{
     background-color: var(--bgColor-one);
     height:20px;
     width: 20px;
@@ -456,7 +456,7 @@ body {
     padding: 2px;
 }
 
-.resume-content .rs-content-wrapper .rs-content .first-rs-icon {
+.resume-content .rs-content-wrapper .rs-content .first-rs-icon, .s-item-one .service-item-content .s-icon {
     background-color: var(--btnColor);    
     height:20px;
     width: 20px;
@@ -484,4 +484,50 @@ body {
 
 /* =====================================
             END OF RESUME STYLES
+========================================*/
+
+
+
+/* =====================================
+            SERVICE STYLES
+========================================*/
+.service-content {
+    text-align: center;
+}
+
+.service-content .s-header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+}
+
+.s-header h2 {
+    max-width: 500px;
+}
+
+.service-content .service-header {
+    color: var(--cardColor);
+    font-family: var(--font-three);
+}
+
+.service-content .service-item-wrapper .s-item-one {
+    background-color: rgba(227, 227, 227, 0.034);
+    border-radius: var(--radius);
+    outline: 1px solid var(--btnColor);
+}
+
+.service-content .service-item-wrapper .service-item {
+    background-color: rgba(227, 227, 227, 0.034);
+    border-radius: var(--radius);
+    display: flex;
+    gap: 30px;
+    padding: 20px 25px;
+}
+
+
+
+/* =====================================
+            END OF SERVICE STYLES
 ========================================*/
